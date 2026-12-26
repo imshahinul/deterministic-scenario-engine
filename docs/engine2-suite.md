@@ -8,6 +8,8 @@ Engine 2 compatibility version 2.0.0, and package-root exports are unchanged.
 
 ## Scope and API
 
+See the [CI failure reproduction example](engine2-ci-failure-reproduction.md).
+
 The API is available only from `scenario_engine.engine2_suite`:
 
 * `Engine2CaseRequest`, `Engine2SuitePlan`, `Engine2CaseOutcome`, and
